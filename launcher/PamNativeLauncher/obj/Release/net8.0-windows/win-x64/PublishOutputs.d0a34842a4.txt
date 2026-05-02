@@ -1,0 +1,2 @@
+C:\Users\User\Documents\New project\launcher\PamNativeLauncher\bin\Release\net8.0-windows\win-x64\publish\PamNativeLauncher.pdb
+C:\Users\User\Documents\New project\launcher\PamNativeLauncher\bin\Release\net8.0-windows\win-x64\publish\PamNativeLauncher.exe
